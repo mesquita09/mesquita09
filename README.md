@@ -1,6 +1,5 @@
 ### Hi! I'm Adelson Mesquita 👋
 
-[![Linkedin: adelsonmesquita](https://img.shields.io/badge/-adelsonmesquita-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/adelsonmesquita/)](https://www.linkedin.com/in/adelsonmesquita/)
 [![GitHub mesquita09](https://img.shields.io/github/followers/mesquita09?label=follow&style=social)](https://github.com/mesquita09)
 
 - I am passionate about technology and how it can transform society. I have a background in business with specialization in finance, however, I dedicate myself to learn programming and software development.
