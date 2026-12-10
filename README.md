@@ -1,4 +1,4 @@
-### Hi! I'm Adelson Mesquita 👋
+### Hi! 👋
 
 [![GitHub mesquita09](https://img.shields.io/github/followers/mesquita09?label=follow&style=social)](https://github.com/mesquita09)
 
